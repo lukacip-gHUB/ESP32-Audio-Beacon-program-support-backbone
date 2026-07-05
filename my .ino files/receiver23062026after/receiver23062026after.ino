@@ -34,7 +34,7 @@ const float AMPLITUDES_OPTIONS[4] = {
   16000,  //high end, likely loud
   32767,  //use when hearing >>> discomfort
 };
-volatile uint8_t AMP_IDX = 1;
+volatile uint8_t AMP_IDX = 0;
 
 struct SoundPayload {
   uint32_t freqS;
